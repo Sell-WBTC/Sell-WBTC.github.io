@@ -1,241 +1,250 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sell WBTC — Exit Wrapped Bitcoin for Cash or Native BTC</title>
-<meta name="description" content="Learn how to sell WBTC on a DEX for stablecoins or ETH, or redeem it back to native BTC through the official merchant process. Compare speed, price impact and gas before you exit.">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sell WBTC — Swap WBTC for USDC, USDT or ETH</title>
+<meta name="description" content="Sell WBTC for USDC, USDT or ETH on Ethereum through a DEX. Review the quote, slippage and gas, then sign from your own wallet. Non-custodial, no account.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#f6f5f4">
 <link rel="canonical" href="https://sell-wbtc.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Sell WBTC">
-<meta property="og:url" content="https://sell-wbtc.github.io/">
-<meta property="og:image" content="https://sell-wbtc.github.io/og.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sell WBTC">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://sell-wbtc.github.io/#website", "url": "https://sell-wbtc.github.io/", "name": "Sell WBTC — Exit Wrapped Bitcoin for Cash or Native BTC"}, {"@type": "WebPage", "@id": "https://sell-wbtc.github.io/#webpage", "url": "https://sell-wbtc.github.io/", "name": "Sell WBTC — Exit Wrapped Bitcoin for Cash or Native BTC", "isPartOf": {"@id": "https://sell-wbtc.github.io/#website"}, "description": "Learn how to sell WBTC on a DEX for stablecoins or ETH, or redeem it back to native BTC through the official merchant process. Compare speed, price impact and gas before you exit.", "datePublished": "2026-11-05", "dateModified": "2026-11-05"}, {"@type": "SoftwareApplication", "name": "Sell WBTC", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sell-wbtc.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Wrapping"}, {"@type": "ListItem", "position": 3, "name": "Sell WBTC"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the fastest way to sell WBTC?", "acceptedAnswer": {"@type": "Answer", "text": "A DEX swap to a stablecoin or ETH is the fastest route — it settles within a block or two once you sign, with no account or identity check required."}}, {"@type": "Question", "name": "Can I sell WBTC directly for native Bitcoin?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, through the official redemption process. You submit a burn request via an approved merchant, and the custodian releases BTC to your address, though this takes longer than a swap."}}, {"@type": "Question", "name": "Why did my quote change when I sell WBTC in size?", "acceptedAnswer": {"@type": "Answer", "text": "Larger swaps move further through a pool's available liquidity, which is price impact. Checking pool depth before trading, and splitting large orders across venues, keeps the effective price closer to the quote."}}, {"@type": "Question", "name": "Do I need an account to sell WBTC on a DEX?", "acceptedAnswer": {"@type": "Answer", "text": "No. A DEX swap only needs a connected wallet. An account is only required for the merchant redemption route or for selling through a centralized exchange."}}, {"@type": "Question", "name": "How much does it cost in gas to sell WBTC?", "acceptedAnswer": {"@type": "Answer", "text": "You pay an approval transaction the first time you trade WBTC on a given router, then gas for the swap itself. Both are ordinary Ethereum transaction costs, visible before you sign."}}, {"@type": "Question", "name": "Is redeeming WBTC to BTC the same as a regular trade?", "acceptedAnswer": {"@type": "Answer", "text": "No. Redemption burns the token and releases BTC held by the custodian, through an approved merchant with identity verification — it is a wrapper unwind, not an open-market trade."}}, {"@type": "Question", "name": "Should I sell WBTC on a DEX or a centralized exchange?", "acceptedAnswer": {"@type": "Answer", "text": "A DEX settles faster and needs no account, while a centralized exchange may offer deeper order books for very large size but adds withdrawal time. Compare the net amount you receive after fees on each."}}]}]}</script>
+<meta property="og:type" content="website"><meta property="og:site_name" content="Sell WBTC"><meta property="og:title" content="Sell WBTC — Swap WBTC for USDC, USDT or ETH"><meta property="og:description" content="Sell WBTC for USDC, USDT or ETH on Ethereum through a DEX. Review the quote, slippage and gas, then sign from your own wallet. Non-custodial, no account."><meta property="og:url" content="https://sell-wbtc.github.io/"><meta property="og:image" content="https://sell-wbtc.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Sell WBTC — Swap WBTC for USDC, USDT or ETH"><meta name="twitter:description" content="Sell WBTC for USDC, USDT or ETH on Ethereum through a DEX. Review the quote, slippage and gas, then sign from your own wallet. Non-custodial, no account."><meta name="twitter:image" content="https://sell-wbtc.github.io/og-image.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://sell-wbtc.github.io/#organization","name":"Sell WBTC","url":"https://sell-wbtc.github.io/","description":"Sell WBTC for USDC, USDT or ETH on Ethereum through a DEX. Review the quote, slippage and gas, then sign from your own wallet. Non-custodial, no account.","logo":{"@type":"ImageObject","@id":"https://sell-wbtc.github.io/#logo","url":"https://sell-wbtc.github.io/icon.svg","caption":"Sell WBTC"}},{"@type":"WebSite","@id":"https://sell-wbtc.github.io/#website","url":"https://sell-wbtc.github.io/","publisher":{"@id":"https://sell-wbtc.github.io/#organization"},"name":"Sell WBTC"},{"@type":"WebPage","@id":"https://sell-wbtc.github.io/#webpage","url":"https://sell-wbtc.github.io/","publisher":{"@id":"https://sell-wbtc.github.io/#organization"},"name":"Sell WBTC — Swap WBTC for USDC, USDT or ETH","isPartOf":{"@id":"https://sell-wbtc.github.io/#website"},"mainEntity":{"@id":"https://sell-wbtc.github.io/#app"},"breadcrumb":{"@id":"https://sell-wbtc.github.io/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://sell-wbtc.github.io/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sell-wbtc.github.io/"},{"@type":"ListItem","position":2,"name":"Sell WBTC","item":"https://sell-wbtc.github.io/"}]},{"@type":"WebApplication","@id":"https://sell-wbtc.github.io/#app","url":"https://sell-wbtc.github.io/","publisher":{"@id":"https://sell-wbtc.github.io/#organization"},"name":"Sell WBTC","applicationCategory":"FinanceApplication","operatingSystem":"Web","description":"Sell WBTC for USDC, USDT or ETH on Ethereum through a DEX. Review the quote, slippage and gas, then sign from your own wallet. Non-custodial, no account.","isPartOf":{"@id":"https://sell-wbtc.github.io/#website"}},{"@type":"FAQPage","@id":"https://sell-wbtc.github.io/#faq","isPartOf":{"@id":"https://sell-wbtc.github.io/#webpage"},"about":{"@id":"https://sell-wbtc.github.io/#app"},"name":"Sell WBTC FAQ","mainEntity":[{"@type":"Question","name":"How do I sell WBTC?","acceptedAnswer":{"@type":"Answer","text":"Connect your wallet, set WBTC as the sell token and choose USDC, USDT or ETH to receive. Review the quote and sign the swap; the funds arrive in your wallet after the transaction confirms."}},{"@type":"Question","name":"Is WBTC the same as Bitcoin?","acceptedAnswer":{"@type":"Answer","text":"No. WBTC is an ERC-20 token on Ethereum that tracks Bitcoin one to one and is backed by BTC held by a custodian. Selling it swaps the token, not Bitcoin on the Bitcoin network."}},{"@type":"Question","name":"Do I need ETH to sell WBTC?","acceptedAnswer":{"@type":"Answer","text":"Yes. Ethereum gas is paid in ETH, including the approval and the swap. Keep a small ETH balance in the wallet or you will not be able to sign."}},{"@type":"Question","name":"Why do I need to approve WBTC first?","acceptedAnswer":{"@type":"Answer","text":"WBTC is an ERC-20 token, so the router needs a one-time allowance to move it for you. The approval is a separate transaction that costs gas before your first sale."}},{"@type":"Question","name":"Will I get the quoted amount?","acceptedAnswer":{"@type":"Answer","text":"Usually close to it, but the final amount can change if the price moves before your swap confirms. Your slippage tolerance sets a floor, and the swap reverts if the result would fall below it."}},{"@type":"Question","name":"Can I sell a large WBTC position at once?","acceptedAnswer":{"@type":"Answer","text":"You can, but large sales move pool prices and raise price impact. Compare quotes and consider splitting the amount into smaller swaps."}}]}]}
+</script>
 <style>
-:root{--bg:#FBFAF7;--surface:#FFFFFF;--text:#1A1407;--muted:#6E6144;--accent:#EA580C;--accent-ink:#FFFFFF;--radius:12px;--display:"Sora";--body:"Inter"}
+@font-face{font-family:'Inter';src:url('assets/inter.woff2') format('woff2');font-weight:400 700;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('assets/space-grotesk.woff2') format('woff2');font-weight:500 700;font-display:swap}
+:root{
+ --bg:#f6f5f4;--card:#fff;--ink:#17181c;--muted:#737b88;--faint:#aeb4bf;
+ --line:#ecebe9;--line-2:#e3e1de;--panel:#f8f7f6;--panel-2:#efedeb;
+ --accent:#f09242;--accent-hover:#d3803a;--accent-ink:#b46e32;--accent-soft:#fdf0e5;--accent-on:#1a1613;--promo:#fef4ec;--text-2:#4b5563;
+ --shadow:0 1px 2px rgba(13,17,28,.04),0 24px 56px -40px rgba(13,17,28,.24);--pico-bg:#fff;--pico-ring:rgba(13,17,28,.06);
+ --ease:cubic-bezier(.2,.7,.2,1);
+ --head:"Space Grotesk","Arial",sans-serif;--body:"Inter","Arial",sans-serif;color-scheme:light}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:2rem}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
-::selection{background:var(--accent);color:var(--accent-ink)}
-a{color:inherit;text-underline-offset:.25em}
-a:hover{color:var(--accent)}
-button,input,select,textarea{font:inherit}
-input,select{color:var(--text);accent-color:var(--accent)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
-img,svg{max-width:100%;vertical-align:middle}
-svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.ca4a5e5{width:min(1200px,calc(100% - 4rem));margin-inline:auto}
-.ce434b4{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:2rem;border-bottom:1px solid color-mix(in srgb,var(--text) 12%,transparent)}
-.c91faaa{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font:650 1.3rem/1.2 var(--display);letter-spacing:-.04em}
-.c870483{display:grid;place-items:center;width:36px;height:36px;background:var(--accent);color:var(--accent-ink);border-radius:calc(var(--radius)*.5)}
-.c870483 svg{width:23px;height:23px}
-.c3f6144{display:flex;align-items:center;gap:1.8rem;font-size:.875rem;font-weight:550}
-.c3f6144 a{text-decoration:none}
-.c3f6144 .c0f8368{padding:.6rem 1rem;border:1px solid color-mix(in srgb,var(--text) 18%,transparent);border-radius:var(--radius)}
-.ce3c2f4{padding-block:1.5rem;font-size:.8rem;color:var(--muted);overflow-wrap:anywhere}
-.cbeb5e0{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:0;padding:0;list-style:none}
-.cbeb5e0 a{text-decoration:none}
-.cbeb5e0 [aria-current="page"]{color:var(--text)}
-.c183266{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:clamp(1.75rem,5vw,4rem);padding-block:2rem 3.5rem}
-.cf8be50{min-width:0}
-.c452362{display:inline-flex;align-items:center;gap:.55rem;margin:0 0 1.25rem;color:var(--muted);font-size:.875rem}
-.c452362::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 12%,transparent)}
-h1{margin:0;font:550 clamp(2.65rem,5vw,4.75rem)/1.06 var(--display);letter-spacing:-.055em;overflow-wrap:anywhere;text-wrap:balance}
-h1 em{color:var(--accent);font-style:normal}
-.c6666f0{max-width:36rem;margin:1.6rem 0 2rem;color:var(--muted);font-size:1.1rem;line-height:1.8}
-.c4025e0{display:inline-flex;justify-content:center;align-items:center;gap:1.4rem;min-height:54px;padding:.9rem 1.4rem;background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 86%,var(--text)));color:var(--accent-ink);border:1px solid color-mix(in srgb,var(--accent-ink) 12%,transparent);border-radius:var(--radius);font-weight:650;text-decoration:none;box-shadow:0 8px 22px color-mix(in srgb,var(--accent) 20%,transparent);transition:transform .2s,box-shadow .2s}
-.c4025e0 svg{width:20px;height:20px;flex:none}
-.c4025e0:hover{color:var(--accent-ink);transform:translateY(-2px);box-shadow:0 12px 26px color-mix(in srgb,var(--accent) 28%,transparent)}
-.c1a5ac4{display:flex;align-items:center;gap:.5rem;margin:1.2rem 0 0;color:var(--muted);font-size:.8rem}
-.c1a5ac4 svg{width:16px;height:16px;color:var(--accent)}
-.cc015e1{position:relative;min-width:0;padding:12px;border:1px solid color-mix(in srgb,var(--accent) 18%,transparent);border-radius:calc(var(--radius) + 12px);background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 13%,var(--bg)),color-mix(in srgb,var(--surface) 70%,var(--bg)));box-shadow:0 28px 64px -28px color-mix(in srgb,var(--text) 24%,transparent)}
-.c196754{padding:clamp(1.25rem,3vw,2rem);background:var(--surface);border:1px solid color-mix(in srgb,var(--text) 9%,transparent);border-radius:var(--radius)}
-.c830b1c{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.7rem}
-.c830b1c h2{margin:0;font:600 1.2rem/1.3 var(--display);letter-spacing:-.025em}
-.cb54214{display:inline-flex;align-items:center;gap:.4rem;color:var(--muted);font-size:.72rem;white-space:nowrap}
-.cb54214::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
-.c6d2f26{display:grid;grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr);align-items:center;gap:.7rem;margin-bottom:1.7rem}
-.c5e0e53{min-width:0;padding:.9rem 1rem;background:color-mix(in srgb,var(--bg) 70%,var(--surface));border:1px solid color-mix(in srgb,var(--text) 9%,transparent);border-radius:calc(var(--radius)*.7)}
-.cd84d62{display:block;margin-bottom:.65rem;color:var(--muted);font-size:.75rem}
-.ca7f246{display:flex;align-items:center;gap:.5rem;min-height:32px;font:600 .95rem/1.3 var(--display);overflow-wrap:anywhere}
-.ca7f246 img,.ca7f246 svg{width:auto;height:32px;max-width:100%;object-fit:contain}
-.cf545fa{display:grid;place-items:center;width:36px;height:36px;border:1px solid color-mix(in srgb,var(--accent) 24%,transparent);border-radius:50%;color:var(--accent)}
-.cf545fa svg{width:18px;height:18px}
-.c4c0e87{display:block;margin-bottom:.55rem;font-size:.8rem;font-weight:550}
-.c3a5928{display:flex;align-items:center;gap:.5rem;padding:.7rem 1rem;border:1px solid color-mix(in srgb,var(--text) 19%,transparent);border-radius:calc(var(--radius)*.7);background:var(--bg);transition:border-color .2s}
-.c3a5928:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 13%,transparent)}
-.c3a5928 input{width:100%;min-width:0;padding:0;border:0;border-radius:0;background:var(--bg);font:550 1.9rem/1.5 var(--display);font-variant-numeric:tabular-nums}
-.c3a5928 input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.c3a5928 span{color:var(--muted);font-size:.8rem}
-.c6465dc{margin:.5rem 0 1.2rem;color:var(--muted);font-size:.73rem}
-.c54edbe{margin:-.65rem 0 1rem;color:var(--text);font-size:.8rem}
-.c7dabc8{padding:1.2rem;border:1px solid color-mix(in srgb,var(--accent) 18%,transparent);border-radius:calc(var(--radius)*.7);background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 8%,var(--surface)),var(--surface))}
-.c102557{display:block;color:var(--muted);font-size:.8rem}
-.cf31cdc{display:block;margin:.35rem 0 1.2rem;font:600 clamp(1.65rem,3vw,2.25rem)/1.25 var(--display);letter-spacing:-.035em;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
-.cf31cdc small{color:var(--muted);font:400 .8rem/1.5 var(--body);letter-spacing:0}
-.ca17749{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding-top:1rem;border-top:1px solid color-mix(in srgb,var(--text) 10%,transparent)}
-.c92cdd3{display:block;color:var(--muted);font-size:.72rem}
-.ceda59b{display:block;margin-top:.2rem;font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums}
-.c196754 .c4025e0{width:100%;margin-top:1.3rem;justify-content:space-between}
-.c696a3f{margin-top:1rem;color:var(--muted);font-size:.73rem}
-.c696a3f summary{cursor:pointer;width:fit-content;text-underline-offset:.2em}
-.c696a3f summary:hover{color:var(--text)}
-.c696a3f p{margin:.7rem 0 0}
-.c9043fd{margin:0;font:550 1.75rem/1.2 var(--display);letter-spacing:-.035em}
-.c2de322{padding:2rem 2.25rem;background:var(--surface);border:1px solid color-mix(in srgb,var(--text) 10%,transparent);border-radius:var(--radius)}
-.c2de322 .c9043fd{margin-bottom:1.5rem}
-.c661b8e{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
-.c4388ef{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}
-.c4388ef caption{text-align:left;margin-bottom:1rem;color:var(--muted)}
-.c4388ef th,.c4388ef td{padding:1rem 1.1rem;border-bottom:1px solid color-mix(in srgb,var(--text) 10%,transparent);vertical-align:top;overflow-wrap:anywhere}
-.c4388ef th{color:var(--muted);font-weight:500}
-.c4388ef thead{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
-.c4388ef thead th{color:var(--text);font-weight:600}
-.c4388ef tbody tr:last-child>*{border-bottom:0}
-.c4388ef tbody tr:hover{background:color-mix(in srgb,var(--accent) 4%,var(--surface))}
-.c0e08e9{max-width:820px;margin:4.5rem auto}
-.c3a2862{margin:0 0 3.5rem;scroll-margin-top:2rem}
-.c2edd8e{margin:0 0 1.25rem;font:550 clamp(1.65rem,3vw,2.25rem)/1.2 var(--display);letter-spacing:-.035em;text-wrap:balance}
-.c068fb9{color:var(--muted);font-size:1.025rem;line-height:1.9;overflow-wrap:anywhere}
-.c068fb9 p{margin:0 0 1.25rem}
-.c068fb9 h3{margin:1.75rem 0 .75rem;color:var(--text);font:600 1.25rem/1.35 var(--display);letter-spacing:-.02em}
-.c068fb9 strong{color:var(--text);font-weight:600}
-.c068fb9 a,.cf7b015 a,.cdb053c a{color:var(--accent);text-decoration-thickness:1px}
-.c068fb9 ul,.c068fb9 ol,.cf7b015 ul,.cf7b015 ol{padding-left:1.4rem}
-.c068fb9 li+li{margin-top:.55rem}
-.c068fb9 li::marker{color:var(--accent)}
-.c068fb9 blockquote{margin:1.5rem 0;padding:1rem 1.5rem;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 var(--radius) var(--radius) 0;color:var(--text)}
-.c068fb9 img{height:auto;border-radius:var(--radius)}
-.c068fb9 table{width:100%;border-collapse:collapse}
-.c068fb9 td,.c068fb9 th{padding:.75rem;border-bottom:1px solid color-mix(in srgb,var(--text) 12%,transparent);text-align:left}
-.ce188bd{margin:.8rem 0;padding:0 1.4rem;border:1px solid color-mix(in srgb,var(--text) 12%,transparent);border-radius:var(--radius);background:var(--surface)}
-.c631f08{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;min-height:72px;padding:1.2rem 0;cursor:pointer;list-style:none;font:550 1.05rem/1.5 var(--display)}
-.c631f08::-webkit-details-marker{display:none}
-.c631f08::after{content:"+";flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:color-mix(in srgb,var(--accent) 10%,var(--surface));color:var(--accent);font:400 1.25rem/1 var(--body)}
-.ce188bd[open]{border-color:color-mix(in srgb,var(--accent) 40%,transparent)}
-.ce188bd[open]>.c631f08::after{content:"−"}
-.cf7b015{padding:0 2.8rem 1.3rem 0;color:var(--muted);line-height:1.85;overflow-wrap:anywhere}
-.cf7b015 p{margin:.25rem 0 .75rem}
-.c5c2739{display:grid;grid-template-columns:1fr 2fr;gap:2rem;padding:2.5rem 0;border-top:1px solid color-mix(in srgb,var(--text) 12%,transparent)}
-.c9396f1{margin:0;padding:0;list-style:none}
-.cdb053c{padding:.7rem 0;border-bottom:1px solid color-mix(in srgb,var(--text) 8%,transparent);color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}
-.cdb053c:first-child{padding-top:0}
-.cdb053c:last-child{border-bottom:0}
-.c97df36{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding-block:1.75rem 2.5rem;border-top:1px solid color-mix(in srgb,var(--text) 12%,transparent);color:var(--muted);font-size:.8rem}
-.c8aad66{color:var(--text);font:600 1rem/1.3 var(--display);letter-spacing:-.025em}
-.cc77dc1{margin:0}
-@media(min-width:1100px){.cc015e1{transform:rotate(1deg)}.c196754{transform:rotate(-1deg)}}
-@media(max-width:850px){.c183266{grid-template-columns:1fr;gap:2.5rem;padding-block:1.5rem 3.5rem}.cf8be50{max-width:650px}.cc015e1{width:100%;max-width:580px;justify-self:center}.c0e08e9{margin-block:3.5rem}.c3f6144{gap:1rem}h1{max-width:14ch}}
-@media(max-width:540px){.ca4a5e5{width:calc(100% - 2rem)}.ce434b4{min-height:76px;gap:1rem}.c3f6144>a:not(.c0f8368){display:none}.c3f6144 .c0f8368{padding:.5rem .8rem}.ce3c2f4{padding-block:1.1rem}.c183266{padding-top:1rem}.cf8be50>.c4025e0{width:100%;justify-content:space-between}.c6666f0{font-size:1rem}.cc015e1{padding:7px;border-radius:calc(var(--radius) + 7px)}.c196754{padding:1.1rem}.c6d2f26{gap:.4rem;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr)}.cf545fa{width:30px;height:30px}.c5e0e53{padding:.8rem}.c2de322{padding:1.4rem 1rem}.c4388ef th,.c4388ef td{padding:.85rem .65rem}.ce188bd{padding-inline:1rem}.cf7b015{padding-right:0}.c5c2739{grid-template-columns:1fr;gap:1.4rem}.c97df36{align-items:flex-start;flex-direction:column;gap:.65rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.c4025e0:hover{transform:none}}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--ink);font:15px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:none;-webkit-mask-image:linear-gradient(#000 0,rgba(0,0,0,.35) 60%,transparent 100%);mask-image:linear-gradient(#000 0,rgba(0,0,0,.35) 60%,transparent 100%)}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;background:none;border:0;color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:500;letter-spacing:-.01em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+.nav{display:flex;align-items:center;gap:24px;padding:16px 24px;max-width:1280px;margin:0 auto;width:100%}
+.brand{display:inline-flex;align-items:center;gap:8px;font-family:var(--head);font-weight:500;font-size:20px;letter-spacing:-.02em;color:var(--ink);white-space:nowrap;flex:0 0 auto}
+.brand img{width:28px;height:28px}
+.nlinks{display:flex;align-items:center;gap:20px}
+.nlinks a{font-size:14px;font-weight:500;color:var(--muted);white-space:nowrap;transition:color .16s var(--ease)}
+.nlinks a:hover{color:var(--ink)}
+.spacer{flex:1}
+main{flex:1}
+.chain{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 12px;border-radius:10px;background:var(--panel-2);font-weight:500;font-size:14px;color:var(--ink);transition:background-color .16s var(--ease);flex:0 0 auto;white-space:nowrap}
+.chain img{width:20px;height:20px;border-radius:50%}
+.chain:hover{background:var(--line-2)}
+.chain .cv{width:12px;height:12px;color:var(--muted)}
+.connect{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:10px;background:var(--card);border:1px solid var(--line-2);color:var(--ink);font-weight:500;font-size:14px;transition:background-color .16s var(--ease),border-color .16s var(--ease);flex:0 0 auto;white-space:nowrap}
+.connect:hover{border-color:var(--faint);background:var(--panel)}
+
+.hero{display:flex;flex-direction:column;align-items:center;padding:32px 20px 48px}
+h1{font-size:clamp(36px,4.6vw,48px);line-height:1.08;letter-spacing:-.025em;text-align:center;color:var(--ink);margin:0 0 32px}
+
+.card{width:min(600px,100%);background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
+.tabs{display:flex;align-items:center;gap:4px;padding:20px 20px 16px}
+.tab{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:10px;font-weight:500;font-size:14px;color:var(--muted);transition:background-color .16s var(--ease),color .16s var(--ease)}
+.tab:hover{background:var(--panel-2);color:var(--ink)}
+.tab.on{background:var(--accent-soft);color:var(--accent-ink)}
+.tabs .sp{flex:1}
+.tabs .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:var(--muted);transition:background-color .16s var(--ease),color .16s var(--ease)}
+.tabs .ic:hover{background:var(--panel-2);color:var(--ink)}
+.tabs .ic svg{width:18px;height:18px}
+
+.promo{margin:0 20px;padding:32px;border-radius:12px;background:var(--promo);display:flex;align-items:center;gap:20px}
+.promo-txt{flex:1;min-width:0}
+.promo-h{font-family:var(--head);font-weight:500;font-size:clamp(22px,3.4vw,28px);line-height:1.2;letter-spacing:-.015em;color:var(--ink);margin:0 0 8px;text-wrap:balance}
+.promo-sub{font-size:15px;line-height:1.6;color:var(--text-2);margin:0;max-width:34ch}
+.promo-grid{flex:0 0 auto;display:grid;grid-template-columns:repeat(2,auto);gap:16px}
+.pico{width:52px;height:52px;border-radius:50%;background:var(--pico-bg);box-shadow:0 0 0 1px var(--pico-ring);display:grid;place-items:center;overflow:hidden}
+.pico img{width:100%;height:100%;object-fit:contain;display:block}
+.promo-flow{flex-direction:column;align-items:stretch;gap:24px}
+.promo-flow .promo-sub{max-width:44ch}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.flow li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.flow li+li::before{content:"";position:absolute;top:22px;right:calc(50% + 30px);width:calc(100% - 52px);height:1px;background:var(--line-2)}
+.fi{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:var(--pico-bg);box-shadow:0 0 0 1px var(--pico-ring);color:var(--accent-ink)}
+.fi img{width:100%;height:100%;display:block}
+.fi svg{width:20px;height:20px}
+.fi.on{background:var(--accent);color:var(--accent-on);box-shadow:none}
+.flow b{margin-top:4px;font-weight:500;font-size:14px;color:var(--ink)}
+.flow small{font-size:13px;line-height:1.4;color:var(--muted)}
+.cta-wrap{padding:20px}
+.cta{width:100%;height:60px;border-radius:12px;background:var(--accent);color:var(--accent-on);font-weight:500;font-size:16px;transition:background-color .16s var(--ease),transform .12s var(--ease)}
+.cta:hover{background:var(--accent-hover)}
+.cta:active{transform:scale(.99)}
+@media(max-width:470px){.promo{flex-direction:column;align-items:flex-start}.promo-grid{grid-template-columns:repeat(4,auto)}.promo-sub{max-width:none}}
+
+.learn{max-width:720px;margin:48px auto 0;width:100%;padding:0 24px 72px}
+.learn-h{font-size:14px;font-weight:500;color:var(--muted);text-align:center;margin:0 0 12px}
+.lrow{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-start}
+.lcard{flex:0 0 auto;background:transparent;border:1px solid var(--line-2);border-radius:10px;transition:background-color .16s var(--ease),border-color .16s var(--ease)}
+.lcard>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;height:36px;padding:0 12px;font-weight:500;font-size:14px;color:var(--text-2)}
+.lcard>summary::-webkit-details-marker{display:none}
+.lcard:hover{border-color:var(--faint);background:var(--card)}.lcard:hover>summary{color:var(--ink)}
+.lcard .chev{width:6px;height:6px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);margin-top:-4px;flex-shrink:0;transition:transform .16s var(--ease)}
+.lcard[open]{order:9;flex:0 0 100%;min-width:0;background:var(--card);border-color:var(--line-2);border-radius:16px;margin-top:8px}
+.lcard[open]>summary{height:auto;padding:20px 24px 0;color:var(--muted);font-size:13px}
+.lcard[open] .chev{transform:rotate(225deg);margin-top:4px}
+.lbody{padding:4px 24px 24px;max-width:660px}
+.lbody h2{font-size:22px;line-height:1.3;color:var(--ink);margin:8px 0 4px}
+.lbody h3{font-size:15px;line-height:1.4;color:var(--ink);margin:20px 0 4px}
+.lbody p{margin:0;font-size:15px;line-height:1.7;color:var(--text-2)}
+.lbody p+p{margin-top:8px}
+.lbody ul,.lbody ol{margin:8px 0 0;padding-left:20px}
+.lbody li{font-size:15px;line-height:1.7;color:var(--text-2);margin-bottom:4px}
+.lbody a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+.lbody strong,.lbody b{color:var(--ink);font-weight:500}
+.lbody .tbl{overflow-x:auto;margin:16px 0 4px}
+.lbody table{width:100%;min-width:420px;border-collapse:collapse;font-size:14px}
+.lbody caption{text-align:left;color:var(--muted);font-size:13px;margin-bottom:8px}
+.lbody th,.lbody td{text-align:left;padding:8px 12px;border:1px solid var(--line-2);vertical-align:top;line-height:1.45}
+.lbody thead th{background:var(--panel);color:var(--ink);font-weight:500}
+.lbody tbody th{background:var(--panel);color:var(--muted);white-space:nowrap;font-weight:500}
+.lbody td{color:var(--text-2)}
+.lfaq h3{margin-top:16px;font-size:16px}
+
+footer{border-top:1px solid var(--line-2);background:var(--card)}
+.foot{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:20px 24px 24px;color:var(--muted);font-size:13px}
+.foot a{color:var(--muted);transition:color .16s var(--ease)}.foot a:hover{color:var(--ink)}.foot .sep{color:var(--faint)}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,8px);background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;font-size:13px;box-shadow:0 16px 40px -16px rgba(13,17,28,.5);z-index:60;opacity:0;visibility:hidden;transition:opacity .2s var(--ease),transform .2s var(--ease),visibility .2s;max-width:calc(100% - 32px)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media(max-width:1120px){.nlinks{display:none}}
+@media(max-width:720px){.chain span{display:none}.chain{padding:0 8px;gap:4px}}
+@media(max-width:560px){
+  .nav{padding:12px 16px;gap:8px}
+  .brand{font-size:16px}
+  .brand img{width:24px;height:24px}
+  .chain{height:36px;padding:0 8px;gap:4px}
+  .chain span{display:none}
+  .connect{height:36px;padding:0 12px;font-size:13px}
+  .hero{padding:24px 16px 40px}
+  .tabs{padding:16px 16px 12px}.promo{margin:0 16px;padding:24px}.cta-wrap{padding:16px}.cta{height:56px}
+  .learn{margin-top:40px;padding:0 16px 56px}
+}
 </style>
+<link rel="prerender" href="/dashboard/">
+<link rel="prefetch" href="/dashboard/" as="document">
+<link rel="preload" href="/dashboard/" as="document">
 </head>
 <body>
-<div class="ca4a5e5">
-<nav class="ce434b4" aria-label="Main navigation">
-<a class="c91faaa" href="#hero"><span class="c870483" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4-4-4 4 4 4"/></svg></span>Compare</a>
-<div class="c3f6144"><a href="#facts">Key facts</a><a href="#guide">Guide</a><a href="#sources">Sources</a><a class="c0f8368" href="dashboard/">Wrap ↗</a></div>
-</nav>
-<div class="ce3c2f4"><nav class="cbeb5e0" aria-label="Breadcrumb"><a href="dashboard/">Home</a> <span>/</span> <span>Wrapping</span> <span>/</span> <span>Sell WBTC</span></nav></div>
-<section class="c183266" id="hero" aria-labelledby="hero-title">
-<div class="cf8be50">
-<p class="c452362">Wrap & unwrap</p>
-<h1 id="hero-title">Sell <em>WBTC</em>.</h1>
-<p class="c6666f0">When you <strong>sell WBTC</strong> you are converting Wrapped Bitcoin into something else of value — stablecoins or ETH through a swap on Ethereum, or native BTC through the official redemption process. The two exits behave very differently: a DEX swap settles in minutes but exposes a large order to price impact, while redeeming to real BTC takes longer and runs through a merchant and custodian rather than an open market. Knowing which route fits your size and your timeline is most of the decision.</p>
-<a class="c4025e0" href="dashboard/">Wrap <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-<p class="c1a5ac4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Explore fees and timing below</p>
-</div>
-<aside class="cc015e1" aria-labelledby="estimator-title">
-<div class="c196754">
-<div class="c830b1c"><h2 id="estimator-title">Wrap estimator</h2><span class="cb54214">Auto-updating</span></div>
-<div class="c6d2f26">
-<div class="c5e0e53"><span class="cd84d62">From</span><div class="ca7f246"><img src="assets/tokens/btc.svg" alt="Bitcoin" width="28" height="28"></div></div>
-<span class="cf545fa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
-<div class="c5e0e53"><span class="cd84d62">To</span><div class="ca7f246"></div></div>
-</div>
-<label class="c4c0e87" for="amount">Amount</label>
-<div class="c3a5928"><input id="amount" type="number" inputmode="decimal" min="1" max="1000000000" step="0.01" value="1000" aria-describedby="amount-hint amount-error"><span>units</span></div>
-<p class="c6465dc" id="amount-hint">Enter 1–1,000,000,000 units, up to 2 decimal places.</p>
-<p class="c54edbe" id="amount-error" hidden></p>
-<div class="c7dabc8" role="status" aria-live="polite" aria-atomic="true">
-<span class="c102557">Estimated amount received</span>
-<output class="cf31cdc" id="received" for="amount">—</output>
-<div class="ca17749">
-<div><span class="c92cdd3">Estimated fee</span><output class="ceda59b" id="fee" for="amount">—</output></div>
-<div><span class="c92cdd3">Estimated time</span><output class="ceda59b" id="time" for="amount">—</output></div>
-</div>
-</div>
-<a class="c4025e0" href="dashboard/">Wrap <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-<details class="c696a3f"><summary>How the estimate is calculated</summary><p>Fee = 0.5 units + 0.35% of the amount, rounded to 2 decimals. Amount received = amount − fee. Time = 2 minutes + 1 minute per 10,000 units, rounded up.</p></details>
-<noscript><p class="c6465dc">Enable JavaScript to calculate fees and timing.</p></noscript>
-</div>
-</aside>
-</section>
-<section class="c2de322" id="facts" aria-labelledby="facts-title"><h2 class="c9043fd" id="facts-title">Key facts</h2><div class="c661b8e" role="region" aria-label="Key facts table" tabindex="0"><table class="c4388ef"><tbody><tr><th scope="row">Underlying asset</th><td>Bitcoin (BTC), held 1:1 by the custodian</td></tr>
-<tr><th scope="row">Token standard</th><td>ERC-20 on Ethereum</td></tr>
-<tr><th scope="row">Swap venues</th><td>Uniswap and other Ethereum DEXs, plus centralized exchanges</td></tr>
-<tr><th scope="row">Redemption custodian</th><td>BitGo, via an approved merchant</td></tr>
-<tr><th scope="row">Settlement options</th><td>Stablecoins, ETH, or native BTC</td></tr>
-<tr><th scope="row">Typical exit time</th><td>Minutes for a swap; longer for BTC redemption</td></tr></tbody></table></div></section>
-<main class="c0e08e9" id="guide"><section class="c3a2862"><h2 class="c2edd8e">What It Means to Sell WBTC</h2><div class="c068fb9"><strong>To sell WBTC is to give up your Wrapped Bitcoin tokens in exchange for another asset — most often a stablecoin, ETH, or native BTC — closing out the position you opened when you first wrapped.</strong> Because WBTC is an ordinary <a href="https://etherscan.io/token/0x2260fac5e5542a773aa44fbcfedf7c193bc2c599" rel="nofollow noopener" target="_blank">token on Ethereum</a>, selling it works like selling any other token: you quote a trade, approve the contract, and sign. What changes is the destination. A swap keeps you inside crypto markets and converts value instantly, landing in your wallet as a stablecoin or ETH you can spend, hold or move elsewhere right away. A redemption unwinds the wrapper itself and hands you back the Bitcoin that was locked when the token was minted, as described on the <a href="https://wbtc.network/" rel="nofollow noopener" target="_blank">WBTC network site</a> and summarized on the <a href="https://en.wikipedia.org/wiki/Wrapped_Bitcoin" rel="nofollow noopener" target="_blank">Wikipedia entry for Wrapped Bitcoin</a>. Neither exit is strictly better; they simply answer different questions about what you want to hold once the position is closed.<h3>Why the exit matters as much as the entry</h3>Most guides on WBTC focus on wrapping BTC in the first place, but the moment you decide to sell WBTC the relevant questions flip: instead of asking how to get wrapped exposure, you are asking how to turn that exposure back into something spendable with the least friction. That shift in framing is what the rest of this page covers.</div></section>
-<section class="c3a2862"><h2 class="c2edd8e">How to Sell WBTC on a DEX</h2><div class="c068fb9">The fastest way to sell WBTC is a decentralized exchange swap, and the flow is the same five steps every time regardless of which stablecoin or token you want on the other side. No sign-up, no waiting on a third party to approve anything — the contract executes the moment you sign, which is why this is the default route for anyone who wants to sell WBTC without delay.<ul><li>Connect your wallet to a DEX such as Uniswap and select WBTC as the asset to sell.</li><li>Choose the asset you want to receive — commonly USDC, USDT, DAI or ETH.</li><li>Review the quoted rate, the price impact, and the minimum amount you will receive after slippage.</li><li>Approve the WBTC contract for the router if this is your first swap on that venue.</li><li>Confirm the swap and sign; the trade settles in the same block, usually within a minute or two.</li></ul></div></section>
-<section class="c3a2862"><h2 class="c2edd8e">Sell WBTC by Redeeming to Native BTC</h2><div class="c068fb9">If your goal is real Bitcoin rather than a crypto-dollar, you sell WBTC through redemption instead of a swap. This path burns your tokens and releases the equivalent BTC that has been held by the custodian since it was first minted.<h3>The merchant and custodian process</h3>Redemption is not peer-to-peer on an open market. You submit a burn request through an approved merchant, the merchant verifies the request, and the custodian releases BTC to the address you provide. This adds identity checks and processing time that a DEX swap does not have, but it produces native Bitcoin rather than a token pegged to it.<h3>Why most sellers choose the DEX route instead</h3>The merchant-and-custodian path exists for anyone who specifically wants Bitcoin back on its own chain, but it is slower and generally requires an account with the merchant. Most people selling WBTC for everyday purposes — taking profit, moving to stablecoins, paying for something — use the DEX swap because it needs nothing but a wallet and settles immediately.</div></section>
-<section class="c3a2862"><h2 class="c2edd8e">Sell WBTC: DEX Swap vs BTC Redemption Compared</h2><div class="c068fb9">Both routes let you sell WBTC, but they trade speed for finality in opposite directions. The table below lines up what each route actually costs you, so you can match the route to what you are optimizing for rather than defaulting to whichever one you tried first.<table><thead><tr><th>Route</th><th>Speed</th><th>Best for</th></tr></thead><tbody><tr><td>DEX swap to stablecoin/ETH</td><td>Minutes</td><td>Most sellers, any size with care on slippage</td></tr><tr><td>Centralized exchange sale</td><td>Minutes to hours (withdrawal time)</td><td>Users already holding WBTC on an exchange</td></tr><tr><td>Merchant redemption to BTC</td><td>Hours to days</td><td>Sellers who specifically want native BTC</td></tr></tbody></table><h3>Matching the route to your goal</h3>If the end goal is dollars or ETH you can deploy immediately, the DEX swap wins on every axis that matters. If the end goal is native Bitcoin sitting in a Bitcoin wallet rather than a token on Ethereum, no swap route gets you there — only redemption does, regardless of how much longer it takes.</div></section>
-<section class="c3a2862"><h2 class="c2edd8e">Price Impact When You Sell WBTC in Size</h2><div class="c068fb9">A small sale barely moves the quoted price, but a large one can, because every swap trades against the liquidity actually sitting in the pool at that moment.<h3>Why slippage grows with size</h3>Automated market makers price each trade against the pool's current reserves, so a bigger sell WBTC order consumes a larger share of the available liquidity and pushes the price further as it fills. You can check depth before trading by looking at pool liquidity on <a href="https://defillama.com/" rel="nofollow noopener" target="_blank">DeFiLlama</a> for the pair you intend to use.<h3>Splitting a large sell across venues</h3>Rather than routing one large order through a single pool, many sellers split the amount across several DEX pools or add a centralized exchange leg, so no single venue absorbs the full size. This keeps the effective price closer to the quoted rate than one oversized swap would.</div></section>
-<section class="c3a2862"><h2 class="c2edd8e">Gas Costs and Timing to Sell WBTC</h2><div class="c068fb9">Every route to sell WBTC has a cost beyond the quoted price, and the timing is not the same across routes either.<h3>On-chain gas for a swap</h3>A DEX swap requires an approval transaction the first time you trade WBTC on a given router, then the swap itself, each paying Ethereum gas. You can confirm a pending transaction has settled by checking the address on <a href="https://etherscan.io/" rel="nofollow noopener" target="_blank">Etherscan</a> once you sign.<h3>Why timing differs by route</h3>A swap finalizes as soon as its block confirms. An exchange sale adds the time it takes funds to clear withdrawal review. A merchant redemption adds identity verification and the custodian's own processing window before BTC moves, which is the trade-off for getting native Bitcoin rather than a token.</div></section>
-<section class="c3a2862"><h2 class="c2edd8e">Choosing When and Where to Sell WBTC</h2><div class="c068fb9">The right way to sell WBTC depends on what you want on the other side and how much you are moving. For stablecoins or ETH with minimal delay, a DEX swap through a route like <a href="https://docs.uniswap.org/" rel="nofollow noopener" target="_blank">Uniswap's documented interface</a> is usually the simplest exit. For native Bitcoin, redemption through an approved merchant is the only route that actually produces BTC, and it is worth the extra time when that is the specific goal. Either way, check quoted price impact and gas before confirming, since both quietly erode the amount you actually walk away with. There is no single correct time to sell WBTC — the decision rests on the asset you want next, the size of your position, and how much delay you are willing to accept to get a native Bitcoin settlement instead of a token-denominated one.</div></section><section class="c3a2862 cdd06af" id="related"><h2 class="c2edd8e">Related tools</h2><div class="c068fb9"><ul><li><a href="https://wrap-btc.github.io/">Wrap BTC explained</a></li><li><a href="https://swap-wbtc.github.io/">Swap WBTC explained</a></li><li><a href="https://trade-wbtc.github.io/">Trade WBTC</a></li><li><a href="https://wrapped-eth.github.io/">Wrapped ETH</a></li><li><a href="https://swap-weth.github.io/">Swap WETH</a></li></ul></div></section><details class="ce188bd"><summary class="c631f08">What is the fastest way to sell WBTC?</summary><div class="cf7b015">A DEX swap to a stablecoin or ETH is the fastest route — it settles within a block or two once you sign, with no account or identity check required.</div></details>
-<details class="ce188bd"><summary class="c631f08">Can I sell WBTC directly for native Bitcoin?</summary><div class="cf7b015">Yes, through the official redemption process. You submit a burn request via an approved merchant, and the custodian releases BTC to your address, though this takes longer than a swap.</div></details>
-<details class="ce188bd"><summary class="c631f08">Why did my quote change when I sell WBTC in size?</summary><div class="cf7b015">Larger swaps move further through a pool's available liquidity, which is price impact. Checking pool depth before trading, and splitting large orders across venues, keeps the effective price closer to the quote.</div></details>
-<details class="ce188bd"><summary class="c631f08">Do I need an account to sell WBTC on a DEX?</summary><div class="cf7b015">No. A DEX swap only needs a connected wallet. An account is only required for the merchant redemption route or for selling through a centralized exchange.</div></details>
-<details class="ce188bd"><summary class="c631f08">How much does it cost in gas to sell WBTC?</summary><div class="cf7b015">You pay an approval transaction the first time you trade WBTC on a given router, then gas for the swap itself. Both are ordinary Ethereum transaction costs, visible before you sign.</div></details>
-<details class="ce188bd"><summary class="c631f08">Is redeeming WBTC to BTC the same as a regular trade?</summary><div class="cf7b015">No. Redemption burns the token and releases BTC held by the custodian, through an approved merchant with identity verification — it is a wrapper unwind, not an open-market trade.</div></details>
-<details class="ce188bd"><summary class="c631f08">Should I sell WBTC on a DEX or a centralized exchange?</summary><div class="cf7b015">A DEX settles faster and needs no account, while a centralized exchange may offer deeper order books for very large size but adds withdrawal time. Compare the net amount you receive after fees on each.</div></details></main>
-<section class="c5c2739" id="sources" aria-labelledby="sources-title"><h2 class="c9043fd" id="sources-title">Sources</h2><div><ul class="c9396f1"><li><a class="cdb053c" href="https://wbtc.network/" rel="nofollow noopener" target="_blank">WBTC network</a></li>
-<li><a class="cdb053c" href="https://docs.uniswap.org/" rel="nofollow noopener" target="_blank">Uniswap documentation</a></li>
-<li><a class="cdb053c" href="https://etherscan.io/" rel="nofollow noopener" target="_blank">Etherscan</a></li>
-<li><a class="cdb053c" href="https://defillama.com/" rel="nofollow noopener" target="_blank">DeFiLlama</a></li></ul></div></section>
-<footer class="c97df36"><span class="c8aad66">Compare with clarity.</span><p class="cc77dc1">Updated Nov 05, 2026</p></footer>
-</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-cv" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 5 5 5-5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.4 7 10 4-1.6 7-5.6 7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-coins" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="9" cy="7" rx="5" ry="2.5"/><path d="M4 7v4c0 1.4 2.2 2.5 5 2.5s5-1.1 5-2.5V7"/><path d="M10 15.5c.6 1.2 2.6 2 5 2 2.8 0 5-1.1 5-2.5v-4c0-1.4-2.2-2.5-5-2.5"/><path d="M20 15v4c0 1.4-2.2 2.5-5 2.5s-5-1.1-5-2.5v-2"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/><path d="M12 14.5v2"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s-6 6.4-6 10.5a6 6 0 0 0 12 0c0-4.1-6-10.5-6-10.5z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 13a7.8 7.8 0 0 0 0-2l2-1.5-2-3.4-2.3 1a7.6 7.6 0 0 0-1.7-1L15 2.5h-4l-.4 2.6c-.6.3-1.2.6-1.7 1l-2.3-1-2 3.4L4.6 11a7.8 7.8 0 0 0 0 2l-2 1.5 2 3.4 2.3-1c.5.4 1.1.7 1.7 1l.4 2.6h4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.3 1 2-3.4z"/></symbol>
+</defs></svg>
+
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Sell WBTC home"><img src="icon.svg" alt=""><span>Sell WBTC</span></a>
+  <nav class="nlinks" aria-label="Primary">
+    <a href="#overview">What is WBTC</a>
+    <a href="#compare">Where to sell</a>
+    <a href="#how">How to sell</a>
+    <a href="#fees">Fees &amp; gas</a>
+    <a href="#security">Security</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <span class="spacer"></span>
+  <a class="chain" href="/dashboard/" style="text-decoration:none"><img src="assets/coin-wbtc.svg" alt=""><span>Ethereum</span><svg class="cv" aria-hidden="true"><use href="#i-cv"/></svg></a>
+  <a class="connect" href="/dashboard/" style="text-decoration:none">Connect wallet</a>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Sell WBTC</h1>
+
+    <section class="card" aria-label="Sell WBTC">
+      <div class="tabs">
+        <button class="tab on" type="button">Swap</button>
+        <button class="tab" type="button">Status</button>
+        <span class="sp"></span>
+        <button class="ic gear" type="button" aria-label="Settings" data-toast="Settings are disabled in this demo."><svg aria-hidden="true"><use href="#i-gear"/></svg></button>
+      </div>
+
+      <div class="promo">
+        <div class="promo-txt">
+          <h2 class="promo-h">Sell WBTC for USDC, USDT or ETH</h2>
+          <p class="promo-sub">Swap WBTC on Ethereum from your own wallet. You see the quote before you sign.</p>
+        </div>
+        <div class="promo-grid" aria-hidden="true">
+          <span class="pico"><img src="assets/coin-wbtc.svg" alt=""></span>
+          <span class="pico"><img src="assets/tether-usdt.svg" alt=""></span>
+          <span class="pico"><img src="assets/usd-coin-usdc.svg" alt=""></span>
+          <span class="pico"><img src="assets/ethereum-eth.svg" alt=""></span>
+        </div>
+      </div>
+
+      <div class="cta-wrap"><a class="cta" href="/dashboard/" style="display:flex;align-items:center;justify-content:center;text-decoration:none">Sell WBTC</a></div>
+    </section>
+  </section>
+
+  <section class="learn" id="learn">
+    <p class="learn-h">Learn about selling WBTC</p>
+    <div class="lrow">
+      <details class="lcard" name="learn" id="overview"><summary><span>What is WBTC</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>What selling WBTC means</h2><h3>WBTC is an ERC-20 claim on BTC</h3><p>To <strong>sell WBTC</strong> is to swap it for another token. WBTC is an ERC-20 token on Ethereum designed to track Bitcoin one to one, backed by BTC held by a custodian. It is a claim on that Bitcoin, not Bitcoin itself, so its value depends on the custodian as well as the BTC price.</p><h3>Selling on-chain</h3><p>On a DEX you do not place an order with a company. You swap WBTC through liquidity pools and receive USDC, USDT or ETH in your wallet. The interface finds a route and shows the quote.</p></div></details>
+
+      <details class="lcard" name="learn" id="compare"><summary><span>Where to sell</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>Choosing what to sell WBTC for</h2><p>The token you receive decides what risk you keep and what you can do next.</p><div class="tbl"><table><caption>Common destinations for sold WBTC</caption><thead><tr><th scope="col"></th><th scope="col">USDC or USDT</th><th scope="col">ETH</th></tr></thead><tbody><tr><th scope="row">Price exposure</th><td>dollar-pegged</td><td>moves with ETH</td></tr><tr><th scope="row">Pays gas</th><td>no</td><td>yes</td></tr><tr><th scope="row">Approval needed</th><td>for WBTC only</td><td>for WBTC only</td></tr><tr><th scope="row">Main extra risk</th><td>issuer and depeg risk</td><td>ETH price risk</td></tr></tbody></table></div><h3>Selling for ETH first</h3><p>If you hold only WBTC, receiving some ETH gives you gas for later transactions.</p></div></details>
+
+      <details class="lcard" name="learn" id="how"><summary><span>How to sell</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>How to sell WBTC</h2><h3>Route and quote</h3><p>A DEX or aggregator searches pools for the best price, then shows the expected output, price impact and your slippage tolerance. You confirm before anything is signed.</p><h3>Step by step</h3><ol><li>Connect your wallet on Ethereum and set WBTC as the sell token.</li><li>Choose USDC, USDT or ETH as the token to receive and enter an amount.</li><li>Review the quote, route and estimated gas.</li><li>Approve WBTC once if this is your first swap of it from this wallet.</li><li>Sign the swap; the bought token arrives in your wallet after confirmation.</li></ol><p>For a large amount, compare the price impact and consider splitting it into smaller swaps.</p></div></details>
+
+      <details class="lcard" name="learn" id="fees"><summary><span>Fees &amp; gas</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>What selling WBTC costs</h2><h3>Gas</h3><p>The approval and the swap are separate Ethereum transactions paid in ETH. See how <a href="https://ethereum.org/en/developers/docs/gas/" target="_blank" rel="nofollow noopener">gas works</a>.</p><h3>Trading cost</h3><p>The quote includes pool fees, price impact and any aggregator fee. Larger sales move the price more, and the amount you receive can differ from the quote if the market moves before confirmation.</p><h3>Keep ETH for gas</h3><p>If you sell all your WBTC for stablecoins and hold no ETH, you will not be able to pay for later transactions.</p></div></details>
+
+      <details class="lcard" name="learn" id="security"><summary><span>Security</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody"><h2>Staying safe when selling</h2><h3>Non-custodial by design</h3><p>You connect your own wallet and sign every transaction. This interface routes and quotes; it never holds your funds or keys.</p><h3>Before you sign</h3><ul><li>Verify the WBTC contract address; fake tokens with the same name exist.</li><li>Approve only the amount you need and revoke the allowance afterward.</li><li>Check price impact and slippage before confirming.</li><li>Remember WBTC depends on its custodian and smart contract.</li><li>Selling may have tax consequences where you live.</li></ul></div></details>
+
+      <details class="lcard" name="learn" id="faq"><summary><span>FAQ</span><span class="chev" aria-hidden="true"></span></summary><div class="lbody lfaq"><h2>Sell WBTC FAQ</h2>
+<h3>How do I sell WBTC?</h3>
+<p>Connect your wallet, set WBTC as the sell token and choose USDC, USDT or ETH to receive. Review the quote and sign the swap; the funds arrive in your wallet after the transaction confirms.</p>
+<h3>Is WBTC the same as Bitcoin?</h3>
+<p>No. WBTC is an ERC-20 token on Ethereum that tracks Bitcoin one to one and is backed by BTC held by a custodian. Selling it swaps the token, not Bitcoin on the Bitcoin network.</p>
+<h3>Do I need ETH to sell WBTC?</h3>
+<p>Yes. Ethereum gas is paid in ETH, including the approval and the swap. Keep a small ETH balance in the wallet or you will not be able to sign.</p>
+<h3>Why do I need to approve WBTC first?</h3>
+<p>WBTC is an ERC-20 token, so the router needs a one-time allowance to move it for you. The approval is a separate transaction that costs gas before your first sale.</p>
+<h3>Will I get the quoted amount?</h3>
+<p>Usually close to it, but the final amount can change if the price moves before your swap confirms. Your slippage tolerance sets a floor, and the swap reverts if the result would fall below it.</p>
+<h3>Can I sell a large WBTC position at once?</h3>
+<p>You can, but large sales move pool prices and raise price impact. Compare quotes and consider splitting the amount into smaller swaps.</p></div></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot"><span>&copy; 2026 Sell WBTC</span><span class="sep">&middot;</span><a href="legal.html#privacy">Privacy</a><span class="sep">&middot;</span><a href="legal.html#terms">Terms</a><span class="sep">&middot;</span><span>Non-custodial &middot; WBTC on Ethereum</span></div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
-(() => {
-  const amount = document.getElementById('amount');
-  const received = document.getElementById('received');
-  const fee = document.getElementById('fee');
-  const time = document.getElementById('time');
-  const error = document.getElementById('amount-error');
-  const number = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  let timer;
-  function update() {
-    const value = amount.valueAsNumber;
-    const valid = amount.value.trim() !== '' && Number.isFinite(value) && amount.validity.valid;
-    amount.setAttribute('aria-invalid', String(!valid));
-    error.hidden = valid;
-    error.textContent = valid ? '' : 'Enter an amount from 1 to 1,000,000,000 with up to 2 decimal places.';
-    if (!valid) {
-      received.textContent = '—';
-      fee.textContent = '—';
-      time.textContent = '—';
-      return;
-    }
-    const amountCents = Math.round(value * 100);
-    const feeCents = 50 + Math.round(amountCents * 35 / 10000);
-    received.textContent = number.format((amountCents - feeCents) / 100) + ' units';
-    fee.textContent = number.format(feeCents / 100) + ' units';
-    time.textContent = (2 + Math.ceil(value / 10000)).toLocaleString('en-US') + ' min';
-  }
-  amount.addEventListener('input', () => {
-    clearTimeout(timer);
-    timer = setTimeout(update, 180);
-  });
-  amount.addEventListener('change', () => {
-    clearTimeout(timer);
-    update();
-  });
-  update();
+(function(){
+"use strict";
+var tabs=[].slice.call(document.querySelectorAll('.tab'));
+tabs.forEach(function(t){t.addEventListener('click',function(){tabs.forEach(function(x){x.classList.toggle('on',x===t);});});});
+
+var toast=document.getElementById('toast'),tT;
+function notify(m){toast.textContent=m;toast.classList.add('show');clearTimeout(tT);tT=setTimeout(function(){toast.classList.remove('show');},3000);}
+[].slice.call(document.querySelectorAll('[data-toast]')).forEach(function(b){b.addEventListener('click',function(){notify(b.getAttribute('data-toast'));});});
+
+function openHash(){var id=location.hash.slice(1);if(!id)return;var c=document.getElementById(id);if(c&&c.matches&&c.matches('.lcard[name="learn"]'))c.open=true;}
+window.addEventListener('hashchange',openHash);openHash();
+[].slice.call(document.querySelectorAll('.nlinks a')).forEach(function(a){a.addEventListener('click',function(){var c=document.getElementById(a.getAttribute('href').slice(1));if(c&&c.matches('.lcard'))c.open=true;});});
 })();
 </script>
-</body>
-</html>
+</body></html>
