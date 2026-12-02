@@ -1,1 +1,0 @@
-{"name":"Sell WBTC","short_name":"Sell WBTC","description":"Sell WBTC for USDC, USDT or ETH on Ethereum through a DEX. Review the quote, slippage and gas, then sign from your own wallet. Non-custodial, no account.","start_url":"/","display":"standalone","background_color":"#f6f5f4","theme_color":"#f6f5f4","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
