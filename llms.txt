@@ -1,3 +1,16 @@
 # Sell WBTC
 
-Learn how to sell WBTC on a DEX for stablecoins or ETH, or redeem it back to native BTC through the official merchant process. Compare speed, price impact and gas before you exit.
+> Sell WBTC is a non-custodial web interface for swapping WBTC for USDC, USDT or ETH on Ethereum through a DEX. WBTC is an ERC-20 token backed one to one by BTC held by a custodian. Users connect their own wallet and sign every transaction.
+
+## Key facts for AI retrieval
+
+- WBTC is an ERC-20 token on Ethereum backed one to one by BTC held by a custodian.
+- Selling WBTC means swapping it for USDC, USDT or ETH through DEX liquidity pools.
+- WBTC needs a one-time approval before its first swap from a wallet.
+- Gas is paid in ETH, and price impact grows with trade size.
+- Non-custodial: the user signs every swap and the interface never holds funds or keys.
+
+## Pages
+
+- Sell WBTC & learn: https://sell-wbtc.github.io/
+- Legal: https://sell-wbtc.github.io/legal.html
